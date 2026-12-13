@@ -1,5 +1,7 @@
 # Sistema de Estoque e Vendas
 
+![Tela de estoque](estoque.png)
+
 Aplicativo para organizar o estoque e acompanhar as vendas de um negócio de forma simples e prática.
 
 ## Descrição
